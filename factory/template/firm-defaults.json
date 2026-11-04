@@ -1,0 +1,22 @@
+{
+  "note": "Workflow configuration every new firm starts with, taken from the original platform's seed.sql. Only generic configuration lives here: the original's organization row, its named deal-source contacts and its investing entities are deliberately absent. Each firm's own organization and entities come from its VC_CONFIG.",
+  "pipelineStages": [
+    { "name": "Thesis Check", "color": "#8b5cf6", "description": "15-30 min analyst review" },
+    { "name": "Initial Screening", "color": "#3b82f6", "description": "Full AI deck analysis" },
+    { "name": "Intro Call", "color": "#06b6d4", "description": "Analyst takes the call" },
+    { "name": "Filter Discussion", "color": "#f59e0b", "description": "Async partner review" },
+    { "name": "Filter IC", "color": "#ef4444", "description": "All partners review" },
+    { "name": "Due Diligence", "color": "#10b981", "description": "Internal + external DD" }
+  ],
+  "industries": [
+    "AI", "Climate", "Consumer", "Crypto", "Data & Analytics", "Defense", "Developer Tools", "FinTech",
+    "GTM", "Hardware", "Healthcare", "Infrastructure", "Legal", "Marketplace", "Operations", "Productivity", "Security"
+  ],
+  "rejectionReasons": {
+    "Founders": ["Lack of domain expertise", "Solo founder risk", "Weak track record", "Culture/values misalignment"],
+    "Industry": ["Market too small", "Regulatory risk", "Outside thesis", "Overcrowded market"],
+    "Execution": ["Poor go-to-market strategy", "Lack of traction", "Scaling concerns", "Burn rate too high"],
+    "Product/Business Model": ["Weak moat / defensibility", "Unclear unit economics", "Product-market fit not proven", "Too early stage for us"]
+  },
+  "investmentInstruments": ["CCPS", "CCD", "Debt", "Common Equity"]
+}

@@ -1,0 +1,8 @@
+{
+  "note": "templateSource is the original platform the template is derived from. It is only ever read (git archive / git log), never written.",
+  "templateSource": "../Dholakia/dealflow-app",
+  "defaults": {
+    "region": "ap-south-1",
+    "firstDevPort": 3101
+  }
+}

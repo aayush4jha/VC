@@ -1,0 +1,33 @@
+1
+00:00:02,002 --> 00:00:08,096
+XYZ Capital, a venture firm, runs its entire
+investment lifecycle on this one platform.
+
+2
+00:00:08,649 --> 00:00:13,509
+Every opportunity moves through a live pipeline,
+from thesis check to due diligence.
+
+3
+00:00:14,226 --> 00:00:19,758
+Each company opens to a full profile, and moving
+a deal forward takes a single click.
+
+4
+00:00:20,309 --> 00:00:25,863
+The portfolio keeps a complete record of every
+investment, with returns calculated automatically.
+
+5
+00:00:26,414 --> 00:00:33,901
+Analytics tracks XIRR, MOIC, DPI and TVPI, alongside
+vintage analysis and team performance.
+
+6
+00:00:34,452 --> 00:00:39,335
+And legal tracking, fund operations and a full
+audit trail keep the firm in control.
+
+7
+00:00:39,887 --> 00:00:42,957
+From first look to final exit, one platform.

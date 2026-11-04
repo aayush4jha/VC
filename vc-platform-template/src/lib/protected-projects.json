@@ -1,0 +1,6 @@
+{
+  "note": "SHA-256 of Supabase project refs this platform must never connect to. Checked at build, at boot and on every request.",
+  "projectRefSha256": [
+    "12d15485bcd228b96911bce91acb36c8b0b41119bdc51a67d2e3def8820bae51"
+  ]
+}

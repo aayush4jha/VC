@@ -1,0 +1,23 @@
+{
+  "name": "vc-platform-factory",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Creates fully independent VC platform instances — own code, Supabase project, database, auth, storage and credentials — from one template.",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "create-vc": "node factory/bin/create-vc.mjs",
+    "vc:provision": "node factory/bin/provision.mjs",
+    "vc:link": "node factory/bin/link.mjs",
+    "vc:migrate": "node factory/bin/migrate.mjs",
+    "vc:check": "node factory/bin/check-isolation.mjs",
+    "vc:list": "node factory/bin/list.mjs",
+    "vc:demo-data": "node factory/bin/demo-data.mjs",
+    "vc:protect": "node factory/bin/protect.mjs",
+    "template:sync": "node factory/bin/sync-template.mjs",
+    "test": "node --test --test-concurrency=1 --test-timeout=900000 'factory/test/*.test.mjs'",
+    "test:fast": "VC_SKIP_BUILD=1 node --test --test-concurrency=1 'factory/test/*.test.mjs'"
+  }
+}

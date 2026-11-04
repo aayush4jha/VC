@@ -1,0 +1,46 @@
+{
+  "deployments": [
+    {
+      "label": "Dholakia Ventures (original platform)",
+      "projectRefSha256": [
+        "12d15485bcd228b96911bce91acb36c8b0b41119bdc51a67d2e3def8820bae51"
+      ],
+      "credentialSha256": [
+        {
+          "env": "GOOGLE_CLIENT_ID",
+          "sha256": "ca1730cabd6879033438771c7a03e4d515e9e3c55d66ac5a9e90af77bc13f48a"
+        },
+        {
+          "env": "GOOGLE_CLIENT_SECRET",
+          "sha256": "b3d2a5c3c97a3deaf216a1a577dd0f035396c5aade9d8328a23ae8010e9c2ca2"
+        },
+        {
+          "env": "NEXT_PUBLIC_SUPABASE_URL",
+          "sha256": "70045279711fe6c7e7869ced6fd05cdd82080f6f9c8e0b320f5a25102190c493"
+        },
+        {
+          "env": "NEXT_PUBLIC_SUPABASE_ANON_KEY",
+          "sha256": "978553c705871095ef7322537d5cb049378b20885cef24709dfe45c9dc3a4335"
+        },
+        {
+          "env": "SUPABASE_SERVICE_ROLE_KEY",
+          "sha256": "e23fef58d54eb2b81a86af08f971d8cbc9a6266d70aba29521e0c6bc138fac88"
+        },
+        {
+          "env": "GMAIL_USER",
+          "sha256": "949e1d61c17a7672966e6713c3b261eaa3e9e3776bf2654f01490b6528ae871c"
+        },
+        {
+          "env": "GMAIL_APP_PASSWORD",
+          "sha256": "22515ff4e841738eec13899ef30eb642ae282e466102a7983bf880103a33a596"
+        },
+        {
+          "env": "GEMINI_API_KEY",
+          "sha256": "5113a66d5b9468249472ef370a2aeea0caf2651859c6a431399ce56f5666bb52"
+        }
+      ],
+      "recordedAt": "2026-11-02T04:40:45.573Z"
+    }
+  ],
+  "note": "SHA-256 fingerprints of deployments that factory-made instances must never connect to or reuse credentials from. Values are not stored."
+}

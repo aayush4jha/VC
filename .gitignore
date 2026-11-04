@@ -1,0 +1,27 @@
+# Installs and build output, wherever they are
+node_modules/
+.next/
+*.tsbuildinfo
+next-env.d.ts
+.*-test/
+.template-node_modules-*
+.DS_Store
+
+# Secrets never belong in the factory's history
+.env*
+!.env.example
+
+# Each firm is its own repository and deployment; only the registry lives here.
+vc-clients/*/
+!vc-clients/registry.json
+
+# Local demo firms: env files with keys and demo passwords
+demo-clients/
+
+# Sales prospect lists: real people's contact details
+sales/
+
+# Documentary scratch: raw capture frames, exploration shots, voice tests
+XYZ_Capital_Documentary/_build/
+XYZ_Capital_Documentary/_explore/
+XYZ_Capital_Documentary/_tools/voicetest/
